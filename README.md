@@ -1,68 +1,72 @@
-# 🎓 CampusAI — Smart Study Assistant  
-CampusAI یک دستیار هوشمند مطالعه است که فایل PDF را خوانده و برای شما:
+# 🎓 CampusAI — Smart Study Assistant
 
-- خلاصه‌ی آموزشی تولید می‌کند  
-- آزمون تعاملی می‌سازد  
-- پاسخ‌ها را خودکار تصحیح می‌کند  
+CampusAI is an intelligent study assistant that reads a PDF file and for you:
 
-## 🚀 ویژگی‌ها
-- پشتیبانی فارسی، انگلیسی، فنلاندی
-- استخراج متن PDF
-- خلاصه‌سازی مبتنی بر هوش مصنوعی
-- تولید آزمون چندگزینه‌ای/تشریحی
-- تصحیح هوشمند و امتیازدهی
-- ذخیره نتیجه آزمون PDF
-- UI مدرن با Streamlit
+- Generates an educational summary
+- Builds an interactive quiz
+- Automatically grades the answers
 
-## 🤠 تکنولوژی‌ها
-| ابزار | کاربرد |
-| --- | --- |
-| Python | منطق برنامه |
-| Streamlit | رابط کاربری |
-| OpenAI API | خلاصه‌سازی + آزمون |
-| PyMuPDF | استخراج متن PDF |
-| FPDF | خروجی PDF |
+## 🚀 Features
 
-## 📦 نصب و اجرا
+- Supports Persian, English, Finnish
+- Extracts text from PDFs
+- AI-powered summarization
+- Generates multiple-choice and short-answer quizzes
+- Smart grading and scoring
+- Save quiz results as PDF
+- Modern UI built with Streamlit
 
-```bash
-git clone https://github.com/mahdiyehmoghzi/CampusAI-Study-Assistant.git
+## 🧠 Technologies
+
+| Tool | Purpose |
+|-----------|-------------------|
+| Python | Core application logic |
+| Streamlit | User interface |
+| OpenAI API | Summarization & quiz generation |
+| PyMuPDF | PDF text extraction |
+| FPDF | PDF output |
+
+## 📦 Installation & Usage
+
+```
+git clone https://github.com/YOUR_USERNAME/CampusAI-Study-Assistant.git
 cd CampusAI-Study-Assistant
 pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## 🔑 تنظیم کلید API
+## 🔑 API Key Setup
 
-فایل زیر را بسازید: `.streamlit/secrets.toml`
+Create a file `.streamlit/secrets.toml` with your OpenAI API key:
 
 ```toml
 OPENAI_API_KEY = "YOUR_KEY"
 ```
 
-## 📂 ساختار پروژه
+## 📂 Project Structure
 
 ```
 CampusAI-Study-Assistant/
- ├─ app.py
- ├─ requirements.txt
- ├─ assets/
- │   └─ logo.png
- └─ .streamlit/
-     └─ secrets.toml.example
+ ├── app.py
+ ├── requirements.txt
+ ├── README.md
+ ├── assets/
+ │   └── logo.png
+ └── .streamlit/
+     └── secrets.toml.example
 ```
 
-## 🌍 دموی پروژه
+## 🌍 Demo
 
-🤠 *به زودی Demo link اضافه می‌شود*
+A live demo will be added soon.
 
-## 💎 آینده پروژه
+## 💡 Future Roadmap
 
-- پشتیبانی صوت و فایل Word
-- embedding برای پیدا کردن صفحات دقیق‌تر
-- قابلیت آپلود چند فایل
-- سیستم Flashcards
+- Voice and Word document support
+- Better page detection with embeddings
+- Multiple file uploads
+- Flashcard system
 
-## ⭐️ حمایت
+## ⭐️ Support
 
-اگر مفید بود ستاره ⭐️ یادت نره :)
+If you find this project useful, please star the repository!
